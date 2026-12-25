@@ -214,6 +214,8 @@ Zoreon is at version **0.1.0** (`package.json`, and the image tag in the Helm ex
 
 ## License
 
+**Free, with no order** ([Zoreon Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. This applies where other text here says a paid order is needed.
+
 Zoreon is source-available under the [Zyvor Production Licence v2.0](LICENSE) (SPDX `LicenseRef-Zyvor-Production-2.0`). A 30-day trial is available on request from sales@zyvor.dev (a paid evaluation Order at no charge); production and any other use needs a paid Order ([zyvor.dev/buy](https://zyvor.dev/buy)) · [Zyvor AI Labs](https://zyvor.dev).
 
 **Price:** US$3 per user per month excl. tax, with a minimum order of US$900. Buy: [zyvor.dev/buy](https://zyvor.dev/buy). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo.
