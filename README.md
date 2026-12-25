@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/social/zoreon-banner-dark.png">
-  <img src="docs/social/zoreon-banner-light.png" width="840" alt="Zoreon: ops chat for infrastructure cutovers. Self-hosted war rooms, threads and huddles.">
-</picture>
+<img src="docs/assets/hero.svg" width="100%" alt="Zoreon: ops chat for infrastructure cutovers. Self-hosted war rooms, threads and huddles.">
 
 [![CI](https://github.com/zyvorai/zoreon/actions/workflows/ci.yml/badge.svg)](https://github.com/zyvorai/zoreon/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/zyvorai/zoreon?label=release&color=0071e3)](https://github.com/zyvorai/zoreon/releases)
