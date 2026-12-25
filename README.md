@@ -12,6 +12,8 @@
 
 ![Mattermost is the tape and Zoreon is the product: browser, Zoreon, optional Mattermost and Postgres](docs/ux/readme-how-it-works.jpg)
 
+Zoreon is self-hosted team chat for infrastructure cutovers: war rooms, threads, search and audio or video huddles in the browser. It is for the teams running a migration or a go-live who want that conversation on their own servers, with or without Mattermost behind it.
+
 <a id="quick-start"></a>
 
 ## Quickstart
