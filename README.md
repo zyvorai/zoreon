@@ -10,6 +10,8 @@
 
 </div>
 
+**Keep the cutover conversation in one war room, on servers you control.**
+
 ![Mattermost is the tape and Zoreon is the product: browser, Zoreon, optional Mattermost and Postgres](docs/ux/readme-how-it-works.jpg)
 
 Zoreon is self-hosted team chat for infrastructure cutovers: war rooms, threads, search and audio or video huddles in the browser. It is for the teams running a migration or a go-live who want that conversation on their own servers, with or without Mattermost behind it.
@@ -45,15 +47,63 @@ Admin bootstrap, TLS, SMTP and Mattermost: [Customer guide](docs/CUSTOMER.md). K
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **War rooms and chat** | Channels, DMs, threads, reactions and markdown. |
-| **Cutover extras** | Stars, pins, bookmarks, remind-in-1h and war-room waves. |
-| **Search** | Filters `from:` `in:` `has:` `before:` `after:` and saved searches. |
-| **Huddles** | In-channel audio and video over WebRTC. |
-| **Mattermost tape** | Optional durable history when `MATTERMOST_URL` and `MATTERMOST_TOKEN` are set; otherwise a local SQL message path. |
-| **Invite-gated sign-in** | Email and password, Google or X; workspace admins, retention and an audit log. |
-| **Self-hosted** | Compose, Helm or podman and systemd; realtime across replicas with Postgres `LISTEN`/`NOTIFY`. |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**War rooms and chat**
+
+Channels, DMs, threads, reactions and markdown.
+
+</td>
+<td width="33%" valign="top">
+
+**Cutover extras**
+
+Stars, pins, bookmarks, remind-in-1h and war-room waves.
+
+</td>
+<td width="33%" valign="top">
+
+**Search**
+
+Filters `from:` `in:` `has:` `before:` `after:` and saved searches.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Huddles**
+
+In-channel audio and video over WebRTC.
+
+</td>
+<td width="33%" valign="top">
+
+**Mattermost tape**
+
+Optional durable history when `MATTERMOST_URL` and `MATTERMOST_TOKEN` are set; otherwise a local SQL message path.
+
+</td>
+<td width="33%" valign="top">
+
+**Invite-gated sign-in**
+
+Email and password, Google or X; workspace admins, retention and an audit log.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Self-hosted**
+
+Compose, Helm or podman and systemd; realtime across replicas with Postgres `LISTEN`/`NOTIFY`.
+
+</td>
+</tr>
+</table>
 
 Web Push needs `VAPID_*` keys. SMTP invites are optional: multi-use links and mailto work without it.
 
