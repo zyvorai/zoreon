@@ -93,7 +93,7 @@ function TrustBand() {
               Self-hosted, source-available
             </Heading>
             <p>
-              Zyvor Production Licence v2.0 (a 30-day trial is available on request from sales@zyvor.dev; production and any other use needs a paid Order) — your network, your secrets. CI runs unit tests,
+              Zyvor Production Licence v2.0 (a 30-day trial is available on request from sales@zyvor.dev; use beyond the free grants of the Free Use Addendum needs a paid Order) — your network, your secrets. CI runs unit tests,
               HTTP smoke tests, and Playwright end-to-end tests (with a
               Postgres service) on every push and PR to main.
             </p>
