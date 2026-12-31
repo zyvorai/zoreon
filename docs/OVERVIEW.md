@@ -105,8 +105,7 @@ helm upgrade --install zoreon ./charts/zoreon \
   --namespace zoreon --create-namespace \
   --set image.repository=your-registry/zoreon \
   --set image.tag=0.1.0 \
-  --set env.BETTER_AUTH_URL=https://zoreon.example.com \
-  --set secret.BETTER_AUTH_SECRET="$(openssl rand -hex 32)"
+  --set env.BETTER_AUTH_URL=https://zoreon.example.com
 ```
 
 Guide: **[docs/HELM.md](HELM.md)**.

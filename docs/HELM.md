@@ -17,13 +17,15 @@ helm upgrade --install zoreon ./charts/zoreon \
   --set image.tag=0.1.0 \
   --set env.BETTER_AUTH_URL=https://zoreon.example.com \
   --set env.ZOREON_BOOTSTRAP_ADMIN_EMAIL=admin@example.com \
-  --set secret.BETTER_AUTH_SECRET="$(openssl rand -hex 32)" \
-  --set postgresql.auth.password="$(openssl rand -hex 16)" \
   --set ingress.enabled=true \
   --set ingress.hosts[0].host=zoreon.example.com \
   --set ingress.hosts[0].paths[0].path=/ \
   --set ingress.hosts[0].paths[0].pathType=Prefix
 ```
+
+`BETTER_AUTH_SECRET` and the database password are generated on the first install and kept on upgrades, in the
+`zoreon-secrets` Secret (which `helm uninstall` leaves behind with the database volume). Do not pass freshly generated
+values with `--set` on an upgrade: the database keeps its original password.
 
 In-cluster Postgres is a single StatefulSet — fine for small installs; prefer managed Postgres in production.
 

@@ -52,7 +52,8 @@ env:
 # Create a Secret from these values (dev only). Prefer existingSecret in prod.
 secret:
   create: true
-  BETTER_AUTH_SECRET: "change-me"
+  # Empty: generated on the first install and kept on upgrades.
+  BETTER_AUTH_SECRET: ""
   MATTERMOST_TOKEN: ""
   SMTP_USER: ""
   SMTP_PASS: ""
@@ -69,7 +70,8 @@ postgresql:
   enabled: true
   auth:
     username: zoreon
-    password: change-me
+    # Empty: generated on the first install and kept on upgrades. Required with existingSecret.
+    password: ""
     database: zoreon
   persistence:
     enabled: true
