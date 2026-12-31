@@ -9,6 +9,15 @@ Zoreon {{ .Chart.AppVersion }} installed as release "{{ .Release.Name }}".
 3. Smoke:
    BASE_URL=http://127.0.0.1:8080 ./scripts/customer-smoke.sh
 
+{{- if and .Values.secret.create (not .Values.existingSecret) }}
+{{- $existing := lookup "v1" "Secret" .Release.Namespace (include "zoreon.secretName" .) }}
+{{- if and $existing $existing.data (eq (get $existing.data "BETTER_AUTH_SECRET" | b64dec) "change-me") }}
+
+WARNING: BETTER_AUTH_SECRET is still the old published default. Set secret.BETTER_AUTH_SECRET to a new random value.
+Doing so signs everyone out, and stored Mattermost tokens have to be entered again.
+{{- end }}
+{{- end }}
+
 Docs: docs/HELM.md · docs/CUSTOMER.md · docs/TESTING.md
 {{- if .Values.postgresql.enabled }}
 

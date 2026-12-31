@@ -45,9 +45,11 @@ app.kubernetes.io/instance: {{ .Release.Name }}
 {{- end -}}
 
 {{- define "zoreon.databaseUrl" -}}
+{{- with .root -}}
 {{- if .Values.postgresql.enabled -}}
-{{- printf "postgres://%s:%s@%s-postgresql:5432/%s" .Values.postgresql.auth.username .Values.postgresql.auth.password (include "zoreon.fullname" .) .Values.postgresql.auth.database -}}
+{{- printf "postgres://%s:%s@%s-postgresql:5432/%s" .Values.postgresql.auth.username $.password (include "zoreon.fullname" .) .Values.postgresql.auth.database -}}
 {{- else -}}
 {{- .Values.secret.DATABASE_URL -}}
+{{- end -}}
 {{- end -}}
 {{- end -}}

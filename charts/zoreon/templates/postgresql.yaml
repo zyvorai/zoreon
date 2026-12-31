@@ -46,7 +46,14 @@ spec:
             - name: POSTGRES_USER
               value: {{ .Values.postgresql.auth.username | quote }}
             - name: POSTGRES_PASSWORD
-              value: {{ .Values.postgresql.auth.password | quote }}
+              {{- if and .Values.secret.create (not .Values.existingSecret) }}
+              valueFrom:
+                secretKeyRef:
+                  name: {{ include "zoreon.secretName" . }}
+                  key: POSTGRES_PASSWORD
+              {{- else }}
+              value: {{ required "set postgresql.auth.password to the password in your DATABASE_URL" .Values.postgresql.auth.password | quote }}
+              {{- end }}
             - name: POSTGRES_DB
               value: {{ .Values.postgresql.auth.database | quote }}
             - name: PGDATA
