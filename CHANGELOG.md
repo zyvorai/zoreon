@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Security
+
+- better-auth 1.6.35 -> 1.7.x (supersedes the "held at 1.6.x" note below). The broker redirect URI stays `/api/auth/oauth2/callback/<id>` and accounts keep the same key, so no broker or database change is needed (`src/lib/auth/broker-oauth.ts`). PKCE stays off.
+
 ### Added (round 3)
 
 - Status-update cadence: `getIncidentStatus` server function (severity `sev1`/`sev2`/`sev3` or `intervalMinutes`, optional `owner`) reports when the next `UPDATE:`/`STATUS:` message is due, whether it is overdue, and open follow-ups (aged, oldest first, owner filter, unowned count). Channel header gets an "Update cadence" selector and overdue indicator.
