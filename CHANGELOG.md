@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.2.0 — 2027-01-02
+
+**Upgrade notes (breaking):** the Helm chart no longer installs the public `change-me` secret; it generates the session signing secret and database password. An existing `change-me` value is not a safe one: replace it. Rotating the signing secret signs users out.
+
+**Security:** no published default secrets, and better-auth 1.7 and other dependencies with critical and high advisories upgraded.
+
 ### Security
 
 - better-auth 1.6.35 -> 1.7.x (supersedes the "held at 1.6.x" note below). The broker redirect URI stays `/api/auth/oauth2/callback/<id>` and accounts keep the same key, so no broker or database change is needed (`src/lib/auth/broker-oauth.ts`). PKCE stays off.

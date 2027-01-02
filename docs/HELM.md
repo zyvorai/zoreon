@@ -6,7 +6,7 @@ Chart: [`charts/zoreon`](../charts/zoreon). Prefer Compose on a single VM ([CUST
 
 - Kubernetes 1.25+
 - Helm 3
-- Image built and pushed (`docker build -t your-registry/zoreon:0.1.0 . && docker push …`)
+- Image built and pushed (`docker build -t your-registry/zoreon:0.2.0 . && docker push …`)
 
 ## Install (in-cluster Postgres)
 
@@ -14,7 +14,7 @@ Chart: [`charts/zoreon`](../charts/zoreon). Prefer Compose on a single VM ([CUST
 helm upgrade --install zoreon ./charts/zoreon \
   --namespace zoreon --create-namespace \
   --set image.repository=your-registry/zoreon \
-  --set image.tag=0.1.0 \
+  --set image.tag=0.2.0 \
   --set env.BETTER_AUTH_URL=https://zoreon.example.com \
   --set env.ZOREON_BOOTSTRAP_ADMIN_EMAIL=admin@example.com \
   --set ingress.enabled=true \
@@ -39,7 +39,7 @@ helm upgrade --install zoreon ./charts/zoreon \
   --set secret.BETTER_AUTH_SECRET='…' \
   --set env.BETTER_AUTH_URL=https://zoreon.example.com \
   --set image.repository=your-registry/zoreon \
-  --set image.tag=0.1.0
+  --set image.tag=0.2.0
 ```
 
 ### Existing Secret
@@ -60,7 +60,7 @@ helm upgrade --install zoreon ./charts/zoreon \
   --set existingSecret=zoreon-secrets \
   --set postgresql.enabled=false \
   --set image.repository=your-registry/zoreon \
-  --set image.tag=0.1.0 \
+  --set image.tag=0.2.0 \
   --set env.BETTER_AUTH_URL=https://zoreon.example.com
 ```
 
