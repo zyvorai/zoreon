@@ -104,7 +104,7 @@ Full lifecycle (bootstrap admin, TLS, SMTP, Mattermost): **[docs/CUSTOMER.md](CU
 helm upgrade --install zoreon ./charts/zoreon \
   --namespace zoreon --create-namespace \
   --set image.repository=your-registry/zoreon \
-  --set image.tag=0.1.0 \
+  --set image.tag=0.2.0 \
   --set env.BETTER_AUTH_URL=https://zoreon.example.com
 ```
 
